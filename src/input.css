@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* DM SANS FONT */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+@theme {
+    --font-primary: "DM Sans", sans-serif;
+    --color-primary: #AA6AAA;
+    --color-secondary: #EAE4EA;
+    --color-darkblue: #18212D;
+    --color-fadeViolet: #8A737D;
+    --color-lightGrey: #717175;
+}
+
+@utility container {
+    max-width: 1500px;
+    margin: auto;
+    padding-inline: 16px;
+}
+
+@utility common-padding {
+    padding-block: 84px;
+}
+
+@utility btn {
+    padding-block: 10px;
+    padding-inline: 25px;
+    border-radius: 36px;
+    background-color: var(--color-primary);
+    color: white;
+    display: inline-block;
+}
+
+@layer base {
+    p {
+        color: var(--color-lightGrey);
+    }
+    h1 {
+        font-size: clamp(1.5rem,5vw,4.063rem);
+        line-height: 1.2;
+        color: var(--color-darkblue);
+        font-weight: 400;
+    }
+    h2 {
+        font-size: clamp(1rem,5vw,3.125rem);
+        line-height: 1.2;
+        color: var(--color-darkblue);
+        font-weight: 400;
+    }
+    h3 {
+        font-size: clamp(1rem,5vw,1.75rem);
+        line-height: 1.2;
+        font-weight: 400;
+    }
+}
